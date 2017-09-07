@@ -1,4 +1,4 @@
-Welcome to the Exercises wiki! Q & A
+# Q & A
 
 Q: 目的: 模拟一个点名系统, 练习用列表存储，进行增删改查
 
